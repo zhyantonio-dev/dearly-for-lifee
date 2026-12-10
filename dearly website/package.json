@@ -1,0 +1,15 @@
+{
+  "name": "dearly-letters-that-last",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check script.js && node --check netlify/lib/backend.mjs && node --check netlify/lib/errors.mjs && node --check netlify/lib/validation.mjs && node --check netlify/functions/letters-create.mjs && node --check netlify/functions/letters-complete.mjs && node --check netlify/functions/letters-read.mjs && node --check netlify/functions/letters-manage.mjs && node --check test/validation.test.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2"
+  }
+}

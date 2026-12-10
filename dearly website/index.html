@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f3eb">
+  <meta name="description" content="Dearly — private, beautiful digital letters made to be kept.">
+  <title>Dearly — Letters That Last</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Dearly home">
+      <span class="brand-mark">D</span>
+      <span>Dearly</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="Main navigation">
+      <a href="#how">How it works</a>
+      <a href="#designs">Letter styles</a>
+      <a href="#memories">Memories</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <button class="nav-cta" data-go-create>Write a letter</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-hearts" aria-hidden="true"><i>♡</i><i>♥</i><i>♡</i><i>♥</i></div>
+      <div class="hero-copy">
+        <p class="eyebrow">For words that stay</p>
+        <h1>Some feelings deserve <em>more than a text.</em></h1>
+        <p class="hero-description">Turn your feelings into something worth keeping.</p>
+        <div class="hero-actions">
+          <button class="button primary" data-go-create><span>Write a Letter</span><b>→</b></button>
+          <button class="button ghost" data-open-share>Open a Letter</button>
+        </div>
+        <div class="trust-line"><span>No account needed</span><i></i><span>Free to write and share</span></div>
+      </div>
+      <div class="hero-art" aria-label="Animated sealed letter">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-envelope">
+          <div class="env-back"></div>
+          <div class="env-letter">
+            <div class="letter-lines"><span></span><span></span><span></span></div>
+            <div class="wax">D</div>
+          </div>
+          <div class="env-front"></div>
+          <div class="env-flap"></div>
+        </div>
+        <div class="art-note note-one">just for you</div>
+        <div class="art-note note-two">♡</div>
+      </div>
+    </section>
+
+    <section class="how section" id="how">
+      <div class="section-heading">
+        <p class="eyebrow">How it works</p>
+        <h2>A little note can mean everything.</h2>
+      </div>
+      <div class="steps">
+        <article><div class="step-icon pen-icon">✎</div><span>01</span><h3>Write from the heart</h3><p>Choose your stationery and make every word feel like yours.</p></article>
+        <article><div class="step-icon lock-icon">⌑</div><span>02</span><h3>Add a little secret</h3><p>Protect your letter with a password shared only by you.</p></article>
+        <article><div class="step-icon share-icon">↗</div><span>03</span><h3>Send it beautifully</h3><p>Share a private link or a QR code that opens into a moment.</p></article>
+      </div>
+    </section>
+
+    <section class="designs section" id="designs">
+      <div class="section-heading row-heading">
+        <div><p class="eyebrow">Stationery collection</p><h2>Choose a setting for your words.</h2></div>
+        <button class="text-link" data-go-create>View all styles <span>→</span></button>
+      </div>
+      <div class="design-grid">
+        <button class="design-card classic" data-theme="classic" data-go-create><div class="mini-page"><b>My dearest</b><i></i><i></i><i></i><span>♡</span></div><p>Classic Love</p></button>
+        <button class="design-card blush" data-theme="blush" data-go-create><div class="mini-page"><b>For you</b><i></i><i></i><i></i><span>♥</span></div><p>Blush Romance</p></button>
+        <button class="design-card vintage" data-theme="vintage" data-go-create><div class="mini-page"><b>Dearly</b><i></i><i></i><i></i><span>✿</span></div><p>Vintage Paper</p></button>
+        <button class="design-card midnight" data-theme="midnight" data-go-create><div class="mini-page"><b>Always</b><i></i><i></i><i></i><span>✦</span></div><p>Midnight</p></button>
+        <button class="design-card garden" data-theme="garden" data-go-create><div class="mini-page"><b>Bloom for you</b><i></i><i></i><i></i><span>❀</span></div><p>Secret Garden</p></button>
+        <button class="design-card celestial" data-theme="celestial" data-go-create><div class="mini-page"><b>Among stars</b><i></i><i></i><i></i><span>☾</span></div><p>Celestial Night</p></button>
+        <button class="design-card ocean" data-theme="ocean" data-go-create><div class="mini-page"><b>Dear heart</b><i></i><i></i><i></i><span>≈</span></div><p>Ocean Blue</p></button>
+        <button class="design-card celebration" data-theme="celebration" data-go-create><div class="mini-page"><b>Celebrate us</b><i></i><i></i><i></i><span>✧</span></div><p>Golden Celebration</p></button>
+      </div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-heading">
+        <p class="eyebrow">My memories</p>
+        <h2>Letters worth finding again.</h2>
+      </div>
+      <div id="memoryList" class="memory-list"></div>
+    </section>
+
+    <section class="testimonials section">
+      <div class="quote-mark">“</div>
+      <blockquote>It felt as if every word had been wrapped in a little ribbon.</blockquote>
+      <p>— Sample reader story</p>
+      <div class="quote-dots"><b></b><i></i><i></i></div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="section-heading"><p class="eyebrow">Questions, answered</p><h2>A few thoughtful details.</h2></div>
+      <div class="faq-list">
+        <details><summary>Do I need an account?<span>+</span></summary><p>No. Anyone can write and share a letter for free without signing in or creating an account.</p></details>
+        <details><summary>Is my letter private?<span>+</span></summary>        <p>Letters are encrypted in your browser before storage. Passwords and encryption keys are never sent to Dearly's database or placed in links or QR codes.</p></details>
+        <details><summary>Can someone open it without a password?<span>+</span></summary><p>No. Every Dearly letter requires a password chosen by the sender, and the recipient must enter it to read the message.</p></details>
+        <details><summary>Do you work on mobile?<span>+</span></summary><p>Dearly is designed to feel natural on phones, tablets, and desktops.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><a class="brand" href="#top"><span class="brand-mark">D</span><span>Dearly</span></a><p>Some feelings deserve more than a text.</p></div>
+    <div class="footer-links"><div><b>Dearly</b><a href="#how">How it works</a><a href="#designs">Letter styles</a><a href="#memories">Memories</a></div><div><b>Support</b><a href="#faq">FAQs</a><a href="mailto:hello@dearly.example">Contact</a><button data-open-privacy>Privacy</button></div></div>
+    <div class="footer-bottom"><span>© 2026 Dearly</span><span>Made with care and a little courage.</span></div>
+  </footer>
+
+  <dialog id="createDialog" class="modal wide-modal">
+    <div class="editor-shell">
+      <header class="editor-header">
+        <button class="icon-button close-editor" aria-label="Close">×</button>
+        <div class="editor-progress"><span class="active">1</span><i></i><span>2</span><i></i><span>3</span></div>
+        <button class="publish-button" id="publishButton">Publish letter</button>
+      </header>
+      <div class="editor-layout">
+        <aside class="editor-controls">
+          <div class="control-section"><h3>Letter details</h3><label>To<input id="recipientInput" maxlength="80" placeholder="My favorite person"></label><label>From<input id="senderInput" maxlength="80" placeholder="Your name"></label><label>Title<input id="titleInput" maxlength="100" placeholder="For everything we've shared"></label><label>Special occasion<select id="occasionInput"><option value="">None</option><option>Birthday</option><option>Anniversary</option><option>Valentine's Day</option><option>Thank you</option><option>Just because</option></select></label></div>
+          <div class="control-section"><h3>Paper</h3><div class="theme-picker" id="themePicker">
+            <button class="theme-swatch active" data-theme="classic" style="--swatch:#f4eee3" aria-label="Classic"></button><button class="theme-swatch" data-theme="blush" style="--swatch:#edc9c7" aria-label="Blush"></button><button class="theme-swatch" data-theme="vintage" style="--swatch:#d9c6a5" aria-label="Vintage"></button><button class="theme-swatch" data-theme="midnight" style="--swatch:#26313d" aria-label="Midnight"></button><button class="theme-swatch" data-theme="garden" style="--swatch:#dce2c8" aria-label="Garden"></button><button class="theme-swatch" data-theme="celestial" style="--swatch:#353454" aria-label="Celestial"></button><button class="theme-swatch" data-theme="ocean" style="--swatch:#bcd2d4" aria-label="Ocean"></button><button class="theme-swatch" data-theme="celebration" style="--swatch:#dcb96f" aria-label="Celebration"></button>
+          </div></div>
+          <div class="control-section"><h3>Typography</h3><div class="font-picker" id="fontPicker"><button class="active" data-font="serif">Aa</button><button data-font="hand">Aa</button><button data-font="sans">Aa</button></div><label class="color-row">Ink color<input id="inkInput" type="color" value="#4b3d38"></label></div>
+          <div class="control-section"><h3>Little details</h3><div class="font-picker" id="stickerPicker" aria-label="Letter sticker"><button class="active" data-sticker="♡" aria-label="Heart">♡</button><button data-sticker="✿" aria-label="Flower">✿</button><button data-sticker="✦" aria-label="Star">✦</button></div><label>Envelope color<input id="envelopeInput" type="color" value="#cfa99f"></label></div>
+          <div class="control-section"><h3>Privacy</h3><label>Password<div class="password-field"><input id="passwordInput" type="password" autocomplete="new-password" placeholder="Create a secret password"><button type="button" id="togglePassword" aria-label="Show password">◉</button></div></label><label>Confirm password<input id="confirmPasswordInput" type="password" autocomplete="new-password" placeholder="Repeat secret"></label><div id="passwordStrength" class="password-strength">Required — share this password with the recipient separately.</div></div>
+        </aside>
+        <section class="preview-pane">
+          <div class="preview-toolbar"><span>Live preview</span><div><button id="zoomOut" aria-label="Zoom out">−</button><button id="zoomIn" aria-label="Zoom in">＋</button></div></div>
+          <article id="letterPreview" class="letter-page theme-classic font-serif">
+            <div class="letter-decor">♡</div>
+            <p class="letter-date" id="previewDate"></p>
+            <h3 id="previewTitle">For everything we've shared</h3>
+            <p class="letter-salutation">My dearest <span id="previewRecipient">you</span>,</p>
+            <textarea id="letterContent" maxlength="10000" placeholder="Write what has been sitting in your heart..."></textarea>
+            <p class="letter-signoff">With all my heart,<br><strong id="previewSender">Yours</strong></p>
+          </article>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="shareDialog" class="modal share-modal">
+    <button class="icon-button close-share" aria-label="Close">×</button>
+    <div id="shareSuccess" class="share-success">
+      <div class="success-seal">♥</div><p class="eyebrow">Ready to open</p><h2>Your letter is waiting.</h2>
+      <label>Private link<div class="copy-row"><input id="shareUrl" readonly><button id="copyLink">Copy</button></div></label>
+      <label>Private creator link — keep this secret<div class="copy-row"><input id="managementUrl" readonly><button id="copyManagementLink">Copy</button></div></label>
+      <p class="creator-warning">This is separate from the letter password. Anyone with this link can revoke the letter.</p>
+      <div class="qr-wrap"><div id="qrCode" role="img" aria-label="QR code for the private letter link"></div></div>
+      <div class="share-actions"><button class="button primary" id="downloadQr">Download QR</button><button class="button ghost" id="nativeShare">Share</button></div>
+      <button class="danger-link" id="revokeLetter">Revoke link</button>
+    </div>
+  </dialog>
+
+  <dialog id="manageDialog" class="modal simple-modal manage-modal">
+    <button class="icon-button close-manage" aria-label="Close">×</button>
+    <p class="eyebrow">Private creator access</p>
+    <h2>Manage your letter</h2>
+    <p id="manageStatus" class="manage-status">Checking your private access…</p>
+    <div class="manage-actions">
+      <button class="button ghost" id="manageRevokeButton" type="button">Revoke letter</button>
+    </div>
+  </dialog>
+
+  <dialog id="letterLinkDialog" class="modal letter-link-modal">
+    <button class="icon-button close-letter-link" aria-label="Close">×</button>
+    <div class="letter-link-art" aria-hidden="true">
+      <div class="letter-link-orbit"></div>
+      <div class="letter-link-envelope">
+        <div class="letter-link-envelope-back"></div>
+        <div class="letter-link-envelope-letter"><span>For you</span><b>♥</b></div>
+        <div class="letter-link-envelope-front"></div>
+        <div class="letter-link-envelope-flap"></div>
+      </div>
+    </div>
+    <div class="letter-link-copy">
+      <p class="eyebrow">Someone sent you something</p>
+      <h2>Open a letter</h2>
+      <p>Paste the private Dearly link you received.</p>
+      <form id="letterLinkForm" novalidate>
+        <label for="letterLinkInput">Dearly link</label>
+        <div class="letter-link-field">
+          <input id="letterLinkInput" type="url" inputmode="url" placeholder="https://..." autocomplete="url">
+          <button type="button" id="pasteLetterLink" aria-label="Paste letter link">Paste</button>
+        </div>
+        <p id="letterLinkError" class="form-error"></p>
+        <button class="button primary" type="submit">Open letter</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog id="openDialog" class="modal open-modal">
+    <button class="icon-button close-open" aria-label="Close">×</button>
+    <div id="sealedView" class="sealed-view">
+      <div class="opening-envelope" id="openingEnvelope"><div class="open-env-back"></div><div class="open-env-letter"><p>A letter for you</p><span>♥</span></div><div class="open-env-front"></div><div class="open-env-flap"></div></div>
+      <p class="eyebrow">A special letter is waiting</p><h2>Enter the secret</h2><form id="unlockForm"><div class="password-field"><input id="unlockPassword" type="password" autocomplete="off" placeholder="Password"><button type="button" id="unlockEye" aria-label="Show password">◉</button></div><p id="unlockError" class="form-error"></p><button class="button primary" type="submit">Unlock Letter</button></form>
+    </div>
+    <article id="revealedLetter" class="revealed-letter" hidden></article>
+  </dialog>
+
+  <dialog id="privacyDialog" class="modal simple-modal"><button class="icon-button close-privacy" aria-label="Close">×</button><h2>Privacy, simply.</h2><p>Dearly encrypts letter text in your browser before sending it to private storage. The letter password and encryption key are never stored. Keep the separate creator link private; it can revoke a letter.</p><p>Dearly uses server-side functions to manage links and storage; encryption and decryption happen on your device.</p></dialog>
+
+  <div class="sound-player" id="soundPlayer">
+    <button id="soundToggle" aria-label="Play ambient sound">♪</button>
+    <div id="soundControls" class="sound-controls"><select id="soundSelect" aria-label="Ambient sound"><option value="silence">Silent</option><option value="rain">Soft rain</option><option value="ocean">Ocean waves</option></select><input id="volumeControl" type="range" min="0" max="1" step="0.05" value="0.35" aria-label="Volume"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
